@@ -1,5 +1,7 @@
 # Horizon IDE
 
+> English version: [README](https://github.com/ed1808/horizon-ide-releases/blob/main/README_EN.md)
+
 **Horizon IDE** es un IDE nativo ligero de escritorio (Tauri v2 + Rust + React/TypeScript + Bun) diseñado para combatir la disociación y la parálisis de arranque en proyectos propios mediante micro-misiones y progresión inspirada en *Horizon Zero Dawn* ("El Foco", GAIA, Calderos, Cuellilargos, Esquirlas, Terrenos de Caza y Bobinas).
 
 ## Funciones principales (v0.5.0)
